@@ -5,14 +5,14 @@ Replication materials for selected results presented in the article **"Explainin
 
 | File | Description |
 |------|-------------|
-| `data_impunity.csv` | Dataset with country-level variables on impunity prevalence |
-| `script_01.R` | R script to read the data and reproduce key results from the article |
+| `data_impunity_03.csv` | Dataset with country-level variables on impunity prevalence |
+| `script_03.R` | R script to read the data and reproduce key results from the article |
 
 ## Usage
 
 1. Ensure you have R installed
 2. Ensure that the following packages are installed: betareg, moments 
-3. Open `script_01.R` in R or RStudio
+3. Open `script_03.R` in R or RStudio
 4. Run the script to replicate the analyses
 
 ## Citation
