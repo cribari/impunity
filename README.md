@@ -5,7 +5,7 @@ Replication materials for selected results presented in the article **"Cross-Cou
 
 | File | Description |
 |------|-------------|
-| `data_impunity_03.csv` | Dataset with country-level variables on impunity prevalence |
+| `data_impunity_03.csv` | Country-level impunity scores and socioeconomic covariates |
 | `script_03.R` | R script to read the data and reproduce key results from the article |
 
 ## Usage
