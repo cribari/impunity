@@ -1,5 +1,5 @@
 # Cross-Country Impunity Modeling 
-Replication materials for selected results presented in the article **"Explaining Cross-Country Variation in Impunity: Further Evidence from Bounded Regression Models"**.
+Replication materials for selected results presented in the article **"Cross-Country Variation in Impunity: Relative Performance and Institutional Responsiveness"**.
 
 ## Contents
 
@@ -19,7 +19,7 @@ Replication materials for selected results presented in the article **"Explainin
 
 If you use these materials, please cite the original article:
 
-> Cribari-Neto, F.; Souza, T.C.; Reis, M.A.F. (2026) "Explaining cross-country variation in impunity: Further evidence from bounded regression models". Working paper, Department of Statistics, Federal University of Pernambuco, Brazil. 
+> Cribari-Neto, F.; Souza, T.C.; Reis, M.A.F. (2026) "Cross-Country Variation in Impunity: Relative Performance and Institutional Responsiveness". Working paper, Department of Statistics, Federal University of Pernambuco, Brazil. 
 
 ## Contact 
 francisco [dot] cribari [at] ufpe [dot] br 
